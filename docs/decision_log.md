@@ -318,6 +318,14 @@ Technical note: terra objects cannot be exported to parallel workers (the extern
 - L4: in the study boxes, in situ - GEBCO is between -23 and +0.3 m; the 92d offsets are almost entirely GEBCO - GLORYS.
 - **PI decision (04/12/2026), both recommendations accepted:** (1) the approved maps keep the GLORYS depth (consistent with the predictors) and the offset and the 5,275 m cap are stated in the Methods and the limitations; (2) the next map version cuts the depth bands on GEBCO, with hadal depths as their own band. This is listed as a gap in Box 1 and in `saida/box_lacunas_tabela.csv` (`scripts/96_box_lacunas.R`).
 
+## 19i. Box 1 text and threshold reading list (04/12/2026, PI decision)
+
+- Box 1 contributions are ordered by the size of the gap they close (mesopelagic, bathypelagic, benthos below 2,000 m, zone limits, epipelagic seasonality), with a sixth contribution: regional thresholds submitted with the fields of the threshold table.
+- GEBCO depth bands leave the contribution list: they are a method correction planned for the next map version. The Box keeps one sentence that invites multibeam bathymetry deposited in GEBCO/Seabed 2030.
+- The repository address moves from the Box to Code availability; the Box points to that section. A contribution guide for thresholds (`docs/contributing_thresholds.md`) is still to be written.
+- Commit 634c0ca (report generator added and later removed) stays in the history; no history rewrite.
+- `scripts/92g_lista_artigos.R`: reading list for the PI, one row per study (23 studies, 33 thresholds), with the thresholds to check in the full text and a priority set by what the study changes in the map: high (6) when the study alone splits a benthic class ("separated by literature") or the map keeps a class against it, medium (8) for validation, support or a value missing from the abstract, low (9) for reported-only thresholds. Corrected values still go to the validation worksheet (92f) by Id.
+
 ## 20. State on 16/10/2026 and next steps (snapshot recorded in the original log)
 
 - Done: Phases 0 to 7 of Guide v3 and Gates 1, 2 and 3. Numbered scripts in `scripts/` (00 to 74, 90 = report).
