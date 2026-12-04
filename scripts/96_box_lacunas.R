@@ -52,7 +52,9 @@ g <- list(
   c("Limites verticais de 200 e 1.000 m", "Só o micronécton apoia 200 m (ω² 0,147); nenhuma fauna apoia 1.000 m; procariotos sem corte preferencial (ω² ≤ 0,019)",
     "Perfis verticais completos na mesma estação (várias profundidades, mesmo aparelho) e DNA ambiental identificado até gênero; Syndiniales ficou de fora por falta de gênero", "Amostra com profundidade de coleta e identificação até gênero"),
   c("Limiares ambientais", "Limiares do GLORYS12 confirmados globalmente (24), regionais (16), não confirmados (4) e não testáveis (16)",
-    "Limiares publicados com variável, valor e região", "Entram na tabela de limiares publicados e são testados pelo mesmo caminho (etapa 3)"))
+    "Limiares publicados com variável, valor e região", "Entram na tabela de limiares publicados e são testados pelo mesmo caminho (etapa 3)"),
+  c("Profundidade do modelo (GLORYS12)", "GLORYS 5,7% mais raso que o GEBCO_2026 (mediana −206 m); teto de 5.275 m (12,7% das células mais fundas; hadal ausente); 1,8% das células mudariam de faixa (15% no talude)",
+    "Corte das faixas de profundidade pela batimetria observada (GEBCO), com o hadal como faixa própria (decisão do PI de 04/12/2026: versão seguinte do mapa)", "Batimetria multifeixe depositada no GEBCO/Seabed 2030; profundidade de coleta em cada evento do OBIS"))
 gap <- setNames(as.data.frame(do.call(rbind, g)), c("lacuna", "tamanho", "dado_que_resolve", "como_contribuir"))
 write.csv(gap, file.path(raiz, "saida/box_lacunas_tabela.csv"), row.names = FALSE, fileEncoding = "UTF-8")
 

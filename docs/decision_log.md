@@ -316,7 +316,7 @@ Technical note: terra objects cannot be exported to parallel workers (the extern
 - Depth band with GEBCO instead of GLORYS: 10,758 cells (1.8%) change band, mostly on the slope (15.1%: 6,202 to > 2,000 m, 2,238 to the shelf); shelf 3.7%, deep 0.1%.
 - Item 4.9 closed: OBIS sampling depth matches GEBCO at the point (median 0 m; 67% within 25%; 1.2% below the seafloor); against the GLORYS cell 67% differ by more than 25%, so the offset is within-cell relief, not data error.
 - L4: in the study boxes, in situ - GEBCO is between -23 and +0.3 m; the 92d offsets are almost entirely GEBCO - GLORYS.
-- Approved maps keep the GLORYS depth (consistent with the predictors); the offset is stated. Using GEBCO for the depth-band cut is left for the next map version (open decision).
+- **PI decision (04/12/2026), both recommendations accepted:** (1) the approved maps keep the GLORYS depth (consistent with the predictors) and the offset and the 5,275 m cap are stated in the Methods and the limitations; (2) the next map version cuts the depth bands on GEBCO, with hadal depths as their own band. This is listed as a gap in Box 1 and in `saida/box_lacunas_tabela.csv` (`scripts/96_box_lacunas.R`).
 
 ## 20. State on 16/10/2026 and next steps (snapshot recorded in the original log)
 
